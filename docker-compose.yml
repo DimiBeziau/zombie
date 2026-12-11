@@ -1,0 +1,38 @@
+# Prod : zb.beziau.dev, joint par le reverse proxy via le réseau externe `public` (hôte cible : zombie, port 3000).
+# Aucun port publié. En local : docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
+#   cp .env.example .env   # renseigner AUTH_SECRET
+#   docker compose up -d --build
+name: zombie
+
+services:
+  zombie:
+    container_name: zombie
+    build: .
+    image: zombie:latest
+    environment:
+      AUTH_SECRET: ${AUTH_SECRET:?AUTH_SECRET manquant — copier .env.example vers .env et le renseigner}
+      AUTH_URL: ${AUTH_URL:-https://zb.beziau.dev}
+      AUTH_TRUST_HOST: "true"
+      REGISTRATION_ENABLED: ${REGISTRATION_ENABLED:-true}
+      SEED_DEMO: ${SEED_DEMO:-true}
+      DATABASE_PATH: /app/data/zombie.db
+      UPLOADS_DIR: /app/data/uploads
+      TZ: Europe/Paris
+    volumes:
+      - zombie-data:/app/data
+    networks:
+      - public
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/login"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+networks:
+  public:
+    external: true
+
+volumes:
+  zombie-data:

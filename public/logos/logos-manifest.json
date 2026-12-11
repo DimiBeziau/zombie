@@ -1,0 +1,450 @@
+{
+  "games/black-ops": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/5b/Black_Ops_II_logo.png/revision/latest?cb=20140505181210",
+    "fetchedAt": "2026-12-11T08:38:06.734Z"
+  },
+  "games/black-ops-4": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-4.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/26/BlackOps4_Logo_NoText_BO4.png/revision/latest?cb=20180803020934",
+    "fetchedAt": "2026-12-11T08:38:38.740Z"
+  },
+  "games/black-ops-6": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-6.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/8/8e/BlackOps6_Logo_White_BO6.png/revision/latest?cb=20240523143414",
+    "fetchedAt": "2026-12-11T08:38:50.407Z"
+  },
+  "games/black-ops-7": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-7.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/c/cd/BlackOps7_Logo_White_BO7.png/revision/latest?cb=20250608183149",
+    "fetchedAt": "2026-12-11T08:38:59.020Z"
+  },
+  "games/black-ops-cold-war": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-cold-war.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/65/BlackOpsColdWar_Logo_Teaser_BOCW.png/revision/latest?cb=20200819203337",
+    "fetchedAt": "2026-12-11T08:38:46.508Z"
+  },
+  "games/black-ops-ii": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-ii.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/5b/Black_Ops_II_logo.png/revision/latest?cb=20140505181210",
+    "fetchedAt": "2026-12-11T08:38:14.467Z"
+  },
+  "games/black-ops-iii": {
+    "source": "wiki",
+    "file": "/logos/games/black-ops-iii.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/63/Black_Ops_III_logo.png/revision/latest?cb=20180521210444",
+    "fetchedAt": "2026-12-11T08:38:24.222Z"
+  },
+  "maps/black-ops--ascension": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--ascension.webp",
+    "page": "https://callofduty.fandom.com/wiki/Ascension",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/fd/Ascension_Menu_Selection_BO.png/revision/latest?cb=20240710071357",
+    "fetchedAt": "2026-12-11T08:38:08.137Z"
+  },
+  "maps/black-ops--call-of-the-dead": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--call-of-the-dead.webp",
+    "page": "https://callofduty.fandom.com/wiki/Call_of_the_Dead",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/7/78/Call_of_the_Dead_Menu_Selection_BO.png/revision/latest?cb=20240710073620",
+    "fetchedAt": "2026-12-11T08:38:08.676Z"
+  },
+  "maps/black-ops--dead-ops-arcade": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--dead-ops-arcade.webp",
+    "page": "https://callofduty.fandom.com/wiki/Dead_Ops_Arcade",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/b9/Dead_Ops_Arcade_Loading_Screen_BO.png/revision/latest?cb=20170925080647",
+    "fetchedAt": "2026-12-11T08:38:12.681Z"
+  },
+  "maps/black-ops--der-riese": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--der-riese.webp",
+    "page": "https://callofduty.fandom.com/wiki/Der_Riese",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/8/86/Der_Riese_Menu_Selection_WaW.png/revision/latest?cb=20161009103603",
+    "fetchedAt": "2026-12-11T08:38:12.134Z"
+  },
+  "maps/black-ops--five": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--five.webp",
+    "page": "https://callofduty.fandom.com/wiki/%22Five%22",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/3/34/Five_Menu_Selection_BO.png/revision/latest?cb=20240710065748",
+    "fetchedAt": "2026-12-11T08:38:07.546Z"
+  },
+  "maps/black-ops--kino-der-toten": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--kino-der-toten.webp",
+    "page": "https://callofduty.fandom.com/wiki/Kino_der_Toten",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/9/97/Kino_Der_Toten_Menu_Selection_BO.png/revision/latest?cb=20240710065123",
+    "fetchedAt": "2026-12-11T08:38:07.018Z"
+  },
+  "maps/black-ops--moon": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--moon.webp",
+    "page": "https://callofduty.fandom.com/wiki/Moon",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/c/cc/Moon_Menu_Selection_BO.png/revision/latest?cb=20240710075602",
+    "fetchedAt": "2026-12-11T08:38:09.764Z"
+  },
+  "maps/black-ops--nacht-der-untoten": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--nacht-der-untoten.webp",
+    "page": "https://callofduty.fandom.com/wiki/Nacht_der_Untoten",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/2b/Nacht_Der_Untoten_Menu_Selection_WaW.png/revision/latest?cb=20161009103531",
+    "fetchedAt": "2026-12-11T08:38:10.319Z"
+  },
+  "maps/black-ops--shangri-la": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--shangri-la.webp",
+    "page": "https://callofduty.fandom.com/wiki/Shangri-La",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/d/d5/Shangri-La_Menu_Selection_BO.png/revision/latest?cb=20240710075204",
+    "fetchedAt": "2026-12-11T08:38:09.226Z"
+  },
+  "maps/black-ops--shi-no-numa": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--shi-no-numa.webp",
+    "page": "https://callofduty.fandom.com/wiki/Shi_No_Numa",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/2f/Shi_No_Numa_Menu_Selection_WaW.png/revision/latest?cb=20161009103553",
+    "fetchedAt": "2026-12-11T08:38:11.524Z"
+  },
+  "maps/black-ops--verruckt": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops--verruckt.webp",
+    "page": "https://callofduty.fandom.com/wiki/Verr%C3%BCckt",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/a/a1/Verruckt_Menu_Selection_WaW.png/revision/latest?cb=20161009103542",
+    "fetchedAt": "2026-12-11T08:38:10.925Z"
+  },
+  "maps/black-ops-4--alpha-omega": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--alpha-omega.webp",
+    "page": "https://callofduty.fandom.com/wiki/Alpha_Omega",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/26/AlphaOmega_LoadingScreen_BO4.png/revision/latest?cb=20190718105320",
+    "fetchedAt": "2026-12-11T08:38:44.100Z"
+  },
+  "maps/black-ops-4--ancient-evil": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--ancient-evil.webp",
+    "page": "https://callofduty.fandom.com/wiki/Ancient_Evil",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/6e/AncientEvil_LoadingScreen_Zombies_BO4.jpg/revision/latest?cb=20190327093059",
+    "fetchedAt": "2026-12-11T08:38:43.377Z"
+  },
+  "maps/black-ops-4--blood-of-the-dead": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--blood-of-the-dead.webp",
+    "page": "https://callofduty.fandom.com/wiki/Blood_of_the_Dead",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/f5/BOTD_Loading_Screen_BO4.jpg/revision/latest?cb=20181026122702",
+    "fetchedAt": "2026-12-11T08:38:41.438Z"
+  },
+  "maps/black-ops-4--classified": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--classified.webp",
+    "page": "https://callofduty.fandom.com/wiki/Classified",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/f0/Classified_Loading_Screen.jpg/revision/latest?cb=20181218012248",
+    "fetchedAt": "2026-12-11T08:38:42.166Z"
+  },
+  "maps/black-ops-4--dead-of-the-night": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--dead-of-the-night.webp",
+    "page": "https://callofduty.fandom.com/wiki/Dead_of_the_Night",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/4/4c/Dead_of_the_Night_BO4.jpg/revision/latest?cb=20181208224019",
+    "fetchedAt": "2026-12-11T08:38:42.802Z"
+  },
+  "maps/black-ops-4--ix": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--ix.webp",
+    "page": "https://callofduty.fandom.com/wiki/IX",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/61/IX_Loading_Screen_BO4.jpg/revision/latest?cb=20181026003523",
+    "fetchedAt": "2026-12-11T08:38:39.123Z"
+  },
+  "maps/black-ops-4--tag-der-toten": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--tag-der-toten.webp",
+    "page": "https://callofduty.fandom.com/wiki/Tag_der_Toten",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/e/ee/TagDerToten_LoadingScreen_BO4.png/revision/latest?cb=20190927170817",
+    "fetchedAt": "2026-12-11T08:38:45.055Z"
+  },
+  "maps/black-ops-4--voyage-of-despair": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-4--voyage-of-despair.webp",
+    "page": "https://callofduty.fandom.com/wiki/Voyage_of_Despair",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/65/Voyage_loading_screen.jpg/revision/latest?cb=20181026122650",
+    "fetchedAt": "2026-12-11T08:38:40.770Z"
+  },
+  "maps/black-ops-6--citadelle-des-morts": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--citadelle-des-morts.webp",
+    "page": "https://callofduty.fandom.com/wiki/Citadelle_des_Morts",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/2b/CitadelleDesMorts_LobbyScreen_BO6.jpg/revision/latest?cb=20241207102722",
+    "fetchedAt": "2026-12-11T08:38:53.150Z"
+  },
+  "maps/black-ops-6--liberty-falls": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--liberty-falls.webp",
+    "page": "https://callofduty.fandom.com/wiki/Liberty_Falls",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/bb/LibertyFalls_AARSummary_Background_BO6.png/revision/latest?cb=20241028192735",
+    "fetchedAt": "2026-12-11T08:38:50.883Z"
+  },
+  "maps/black-ops-6--reckoning": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--reckoning.webp",
+    "page": "https://callofduty.fandom.com/wiki/Reckoning",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/b9/Reckoning_LobbyScreen_BO6.jpg/revision/latest?cb=20250810235458",
+    "note": "image choisie par le propriétaire",
+    "fetchedAt": "2026-12-11T08:52:56.762Z"
+  },
+  "maps/black-ops-6--shattered-veil": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--shattered-veil.webp",
+    "page": "https://callofduty.fandom.com/wiki/Shattered_Veil",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/8/8a/ShatteredVeil_LobbyScreen_BO6.jpg/revision/latest?cb=20250403124538",
+    "fetchedAt": "2026-12-11T08:38:54.924Z"
+  },
+  "maps/black-ops-6--terminus": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--terminus.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/8/8b/LoadingScreen_Terminus_MW4.png/revision/latest?cb=20261112004406",
+    "fetchedAt": "2026-12-11T08:38:52.346Z"
+  },
+  "maps/black-ops-6--the-tomb": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-6--the-tomb.webp",
+    "page": "https://callofduty.fandom.com/wiki/The_Tomb",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/3/39/TheTomb_LobbyScreen_BO6.jpg/revision/latest?cb=20250131012044",
+    "fetchedAt": "2026-12-11T08:38:54.099Z"
+  },
+  "maps/black-ops-7--ashes-of-the-damned": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-7--ashes-of-the-damned.webp",
+    "page": "https://callofduty.fandom.com/wiki/Ashes_of_the_Damned",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/2/2e/AshesOfTheDamned_MenuScreen_BO7.jpg/revision/latest?cb=20251116004912",
+    "fetchedAt": "2026-12-11T08:38:59.386Z"
+  },
+  "maps/black-ops-7--astra-malorum": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-7--astra-malorum.webp",
+    "page": "https://callofduty.fandom.com/wiki/Astra_Malorum",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/55/AstraMalorum_MenuScreen_BO7.jpg/revision/latest?cb=20251206231920",
+    "fetchedAt": "2026-12-11T08:39:00.161Z"
+  },
+  "maps/black-ops-7--exit-115-survie": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-7--exit-115-survie.webp",
+    "page": "https://callofduty.fandom.com/wiki/Exit_115",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/b7/Exit115_MenuScreen_BO7.jpg/revision/latest?cb=20251206231922",
+    "fetchedAt": "2026-12-11T08:39:02.394Z"
+  },
+  "maps/black-ops-7--paradox-junction": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-7--paradox-junction.webp",
+    "page": "https://callofduty.fandom.com/wiki/Paradox_Junction",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/d/dc/ParadoxJunction_MenuScreen_BO7.jpg/revision/latest?cb=20260326212156",
+    "fetchedAt": "2026-12-11T08:39:00.924Z"
+  },
+  "maps/black-ops-7--totenreich": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-7--totenreich.webp",
+    "page": "https://callofduty.fandom.com/wiki/Totenreich",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/5e/Totenreich_MenuScreen_BO7.jpg/revision/latest?cb=20260501194406",
+    "fetchedAt": "2026-12-11T08:39:01.726Z"
+  },
+  "maps/black-ops-cold-war--die-maschine": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-cold-war--die-maschine.webp",
+    "page": "https://callofduty.fandom.com/wiki/Die_Maschine",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/8/8b/DieMaschine_New_Selection_Screen_BOCW.png/revision/latest?cb=20210208133934",
+    "fetchedAt": "2026-12-11T08:38:46.935Z"
+  },
+  "maps/black-ops-cold-war--firebase-z": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-cold-war--firebase-z.webp",
+    "page": "https://callofduty.fandom.com/wiki/Firebase_Z",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/7/7a/FirebaseZ_Promo_BOCW.jpg/revision/latest?cb=20210114170936",
+    "fetchedAt": "2026-12-11T08:38:47.654Z"
+  },
+  "maps/black-ops-cold-war--forsaken": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-cold-war--forsaken.webp",
+    "page": "https://callofduty.fandom.com/wiki/Forsaken",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/e/e5/Forsaken_Selection_Screen_BOCW.png/revision/latest?cb=20211127150921",
+    "fetchedAt": "2026-12-11T08:38:48.814Z"
+  },
+  "maps/black-ops-cold-war--mauer-der-toten": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-cold-war--mauer-der-toten.webp",
+    "page": "https://callofduty.fandom.com/wiki/Mauer_der_Toten",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/56/MauerDerToten_Selection_Screen_BOCW.png/revision/latest?cb=20211127150912",
+    "fetchedAt": "2026-12-11T08:38:48.245Z"
+  },
+  "maps/black-ops-cold-war--outbreak": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-cold-war--outbreak.webp",
+    "page": "https://callofduty.fandom.com/wiki/Outbreak_(Exo_Zombies)",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/d/db/Outbreak_Environment_AW.jpg/revision/latest?cb=20150116235718",
+    "fetchedAt": "2026-12-11T08:38:49.546Z"
+  },
+  "maps/black-ops-ii--buried": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--buried.webp",
+    "page": "https://callofduty.fandom.com/wiki/Buried",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/7/71/Buried_menu_BOII.png/revision/latest?cb=20161102222409",
+    "fetchedAt": "2026-12-11T08:38:20.525Z"
+  },
+  "maps/black-ops-ii--bus-depot": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--bus-depot.webp",
+    "page": "https://callofduty.fandom.com/wiki/Bus_Depot",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/1/19/BusDepotSurvival.png/revision/latest?cb=20250910155539",
+    "fetchedAt": "2026-12-11T08:38:15.411Z"
+  },
+  "maps/black-ops-ii--die-rise": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--die-rise.webp",
+    "page": "https://callofduty.fandom.com/wiki/Die_Rise",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/60/Die_Rise_menu_selection_BO2.png/revision/latest?cb=20161102222915",
+    "fetchedAt": "2026-12-11T08:38:19.407Z"
+  },
+  "maps/black-ops-ii--farm": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--farm.webp",
+    "page": "https://callofduty.fandom.com/wiki/Farm",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/5/5e/GRFarmSurvival.png/revision/latest?cb=20250910155625",
+    "fetchedAt": "2026-12-11T08:38:18.150Z"
+  },
+  "maps/black-ops-ii--mob-of-the-dead": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--mob-of-the-dead.webp",
+    "page": "https://callofduty.fandom.com/wiki/Mob_of_the_Dead",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/a/aa/Mob_of_the_Dead_menu_selection_BO2.png/revision/latest?cb=20161102222825",
+    "fetchedAt": "2026-12-11T08:38:19.939Z"
+  },
+  "maps/black-ops-ii--nuketown-zombies": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--nuketown-zombies.webp",
+    "page": "https://callofduty.fandom.com/wiki/Nuketown_Zombies",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/7/74/Nuketown_menu_selection_BO2.png/revision/latest?cb=20161102222934",
+    "fetchedAt": "2026-12-11T08:38:18.746Z"
+  },
+  "maps/black-ops-ii--origins": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--origins.webp",
+    "page": "https://callofduty.fandom.com/wiki/Origins",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/b2/Origins_Lobby_Icon_BO2.png/revision/latest?cb=20161102222425",
+    "fetchedAt": "2026-12-11T08:38:21.138Z"
+  },
+  "maps/black-ops-ii--town": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--town.webp",
+    "page": "https://callofduty.fandom.com/wiki/Town",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/f8/GRTownSurvival.png/revision/latest?cb=20250910155429",
+    "fetchedAt": "2026-12-11T08:38:16.024Z"
+  },
+  "maps/black-ops-ii--tranzit": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-ii--tranzit.webp",
+    "page": "https://callofduty.fandom.com/wiki/TranZit",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/f9/TranZit_lobby_BOII.png/revision/latest?cb=20161102222339",
+    "fetchedAt": "2026-12-11T08:38:14.794Z"
+  },
+  "maps/black-ops-iii--ascension-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--ascension-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/f/fd/Ascension_Menu_Selection_BO.png/revision/latest?cb=20240710071357",
+    "fetchedAt": "2026-12-11T08:38:34.802Z"
+  },
+  "maps/black-ops-iii--der-eisendrache": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--der-eisendrache.webp",
+    "page": "https://callofduty.fandom.com/wiki/Der_Eisendrache",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/e/e4/Der_Eisendrache_Menu_Selection_BO3.png/revision/latest?cb=20240702061147",
+    "fetchedAt": "2026-12-11T08:38:25.968Z"
+  },
+  "maps/black-ops-iii--der-riese-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--der-riese-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/b/b3/Der_Riese_Map.jpg/revision/latest?cb=20090813153358",
+    "fetchedAt": "2026-12-11T08:38:34.014Z"
+  },
+  "maps/black-ops-iii--gorod-krovi": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--gorod-krovi.webp",
+    "page": "https://callofduty.fandom.com/wiki/Gorod_Krovi",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/7/72/Gorod_Krovi_Menu_Selection_BO3.png/revision/latest?cb=20240702061419",
+    "fetchedAt": "2026-12-11T08:38:27.350Z"
+  },
+  "maps/black-ops-iii--kino-der-toten-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--kino-der-toten-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/9/97/Kino_Der_Toten_Menu_Selection_BO.png/revision/latest?cb=20240710065123",
+    "fetchedAt": "2026-12-11T08:38:32.645Z"
+  },
+  "maps/black-ops-iii--moon-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--moon-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/c/cc/Moon_Menu_Selection_BO.png/revision/latest?cb=20240710075602",
+    "fetchedAt": "2026-12-11T08:38:36.406Z"
+  },
+  "maps/black-ops-iii--nacht-der-untoten-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--nacht-der-untoten-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/6/64/Nacht_Der_Untoten_Menu_Selection_BO3.png/revision/latest?cb=20240702024144",
+    "fetchedAt": "2026-12-11T08:38:29.055Z"
+  },
+  "maps/black-ops-iii--origins-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--origins-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/0/09/Origins_Menu_Selection_BO3.png/revision/latest?cb=20240702061640",
+    "fetchedAt": "2026-12-11T08:38:37.416Z"
+  },
+  "maps/black-ops-iii--revelations": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--revelations.webp",
+    "page": "https://callofduty.fandom.com/wiki/Revelations_(mission)",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/e/e5/Revelations_MenuScreen_BO.png/revision/latest?cb=20251016205206",
+    "fetchedAt": "2026-12-11T08:38:28.094Z"
+  },
+  "maps/black-ops-iii--shadows-of-evil": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--shadows-of-evil.webp",
+    "page": "https://callofduty.fandom.com/wiki/Shadows_of_Evil",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/1/14/Shadows_of_Evil_Menu_Selection_BO3.png/revision/latest?cb=20240702060940",
+    "fetchedAt": "2026-12-11T08:38:24.613Z"
+  },
+  "maps/black-ops-iii--shangri-la-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--shangri-la-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/d/d5/Shangri-La_Menu_Selection_BO.png/revision/latest?cb=20240710075204",
+    "fetchedAt": "2026-12-11T08:38:35.612Z"
+  },
+  "maps/black-ops-iii--shi-no-numa-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--shi-no-numa-chronicles.webp",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/1/16/Shi_No_Numa_Menu_Selection_BO3.png/revision/latest?cb=20240702024516",
+    "fetchedAt": "2026-12-11T08:38:31.744Z"
+  },
+  "maps/black-ops-iii--the-giant": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--the-giant.webp",
+    "page": "https://callofduty.fandom.com/wiki/The_Giant",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/4/4d/The_Giant_Menu_Selection_BO3.png/revision/latest?cb=20240702025643",
+    "fetchedAt": "2026-12-11T08:38:25.313Z"
+  },
+  "maps/black-ops-iii--verruckt-chronicles": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--verruckt-chronicles.webp",
+    "page": "https://callofduty.fandom.com/wiki/Verr%C3%BCckt",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/a/a1/Verruckt_Menu_Selection_WaW.png/revision/latest?cb=20161009103542",
+    "fetchedAt": "2026-12-11T08:52:56.762Z",
+    "note": "copie de Verrückt (Black Ops), demandé par le propriétaire"
+  },
+  "maps/black-ops-iii--zetsubou-no-shima": {
+    "source": "wiki",
+    "file": "/logos/maps/black-ops-iii--zetsubou-no-shima.webp",
+    "page": "https://callofduty.fandom.com/wiki/Zetsubou_No_Shima",
+    "image": "https://static.wikia.nocookie.net/callofduty/images/0/06/Zetsubou_No_Shima_Menu_Selection_BO3.png/revision/latest?cb=20240702061314",
+    "fetchedAt": "2026-12-11T08:38:26.734Z"
+  }
+}

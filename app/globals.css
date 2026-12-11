@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #070807;
+  --color-surface: #101311;
+  --color-surface-2: #181c19;
+  --color-line: #262c27;
+  --color-blood: #c1121f;
+  --color-blood-dark: #7a0b13;
+  --color-toxic: #7dff2e;
+  --color-toxic-dim: #3f8f12;
+  --color-ink: #e9efe6;
+  --color-muted: #8b968a;
+  --font-display: var(--font-display), Impact, system-ui, sans-serif;
+}
+
+html { color-scheme: dark; }
+body {
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(193, 18, 31, 0.16), transparent 60%),
+    radial-gradient(80% 40% at 100% 100%, rgba(125, 255, 46, 0.06), transparent 60%),
+    var(--color-bg);
+  background-attachment: fixed;
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+@utility card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+}
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 3rem; padding: 0 1.25rem; border-radius: .85rem; font-weight: 700;
+  background: var(--color-blood); color: white; border: 1px solid var(--color-blood-dark);
+  transition: transform .08s, filter .15s; cursor: pointer;
+  &:active { transform: scale(.97); }
+  &:hover { filter: brightness(1.12); }
+  &:disabled { opacity: .5; cursor: not-allowed; }
+}
+@utility btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 3rem; padding: 0 1.25rem; border-radius: .85rem; font-weight: 600;
+  background: var(--color-surface-2); color: var(--color-ink); border: 1px solid var(--color-line);
+  cursor: pointer; transition: transform .08s, border-color .15s;
+  &:active { transform: scale(.97); }
+  &:hover { border-color: var(--color-toxic-dim); }
+}
+@utility input {
+  width: 100%; min-height: 3rem; padding: 0 1rem; border-radius: .85rem;
+  background: var(--color-surface-2); border: 1px solid var(--color-line); color: var(--color-ink);
+  font-size: 1rem;
+  &:focus { outline: 2px solid var(--color-toxic-dim); outline-offset: 1px; }
+}
+@utility label {
+  display: block; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--color-muted); margin-bottom: .4rem; font-weight: 600;
+}
+@utility font-title { font-family: var(--font-display); letter-spacing: .04em; text-transform: uppercase; }
+
+.skeleton { background: linear-gradient(90deg, var(--color-surface) 25%, var(--color-surface-2) 50%, var(--color-surface) 75%); background-size: 200% 100%; animation: sk 1.4s infinite; border-radius: 1rem; }
+@keyframes sk { to { background-position: -200% 0; } }
+
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }

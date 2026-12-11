@@ -1,0 +1,7 @@
+# Surcharge pour tester en local : publie le port sur localhost (réseau `public` à créer une fois :
+# docker network create public).
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
+services:
+  zombie:
+    ports:
+      - "127.0.0.1:${ZOMBIE_PORT:-3000}:3000"
